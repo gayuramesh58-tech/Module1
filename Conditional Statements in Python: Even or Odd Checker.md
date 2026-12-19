@@ -18,7 +18,9 @@ if a % 2 == 0:
     print("EVEN")
 else:
     print("ODD")
+    
 ## Output
 <img width="295" height="211" alt="737097044-866b0d70-9b6f-44d9-996c-1320367a52ea" src="https://github.com/user-attachments/assets/64e4c39a-c749-4b41-bc46-8baa0df3274f" />
+
 ## Result
 Thus, the Python program to check whether a given number is even or odd using if...else statements was successfully executed and verified.
